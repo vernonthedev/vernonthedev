@@ -106,7 +106,7 @@ offline systems.
 -->
 
 ## Current Projects
-- 💊 [PharmaFlow](https://pharmaflow.backbone.hk) - Pharmacy Management System for managing pharmacy stock and multi-branch operations.<br>
+- 💊 [PharmaFlow](https://pharmaflow.eu.cc) - Pharmacy Management System for managing pharmacy stock and multi-branch operations.<br>
 - 👀 [Veike Salon Supplies](https://veikesalonsupplies.com) - Ecommerce Platform for Salon & High quality beauty products.<br>
 - 🧙‍♂️ [Care Confirm](https://careconfirm.medic.hk) - Helping therapists, & service professionals reduce missed appointments.<br>
 - 🦀 [NestForge](https://github.com/vernonthedev/nestforge) - Rust backend framework that gives `NestJS`-style structure (modules, controllers, services, DI).<br>
