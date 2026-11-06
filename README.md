@@ -7,8 +7,7 @@
 # <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> I'm vernonthedev!
 **Full Stack Engineer** · **Open Source** · **Content Creator** [![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vernonthedev) 
 <br /> 
-
-<!--Intro-->               
+              
 <!-- <p align="left">I build web, mobile, desktop, and cloud applications with a focus on developer tooling, business automation, and scalable SaaS products. Over the years, I've worked across Laravel, Flutter, React, Effect TS, Next.js, NestJS, Rust, Go, and cloud-native technologies to help businesses streamline operations, improve productivity, and launch products faster.</p>
 
 - I’m learning many things, and I believe that every day is a learning and grinding opportunity & am gaining more experience while enhancing my skills within the AI space and the cybersecurity realm.
@@ -50,7 +49,6 @@ offline systems.
 > ### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> Track Coding Stats at [Shiprank](https://shiprank.dev/vernonthedev). 
 > [![](https://img.shields.io/badge/vernon.vlabs.cc-black?style=flat-square&logo=codesandbox&logoColor=white)](https://vernon.vlabs.cc)
 
-<!--Profile Count Badge-->
 <div align="left">
 <p>
   <img src="https://komarev.com/ghpvc/?username=vernonthedev&label=Profile%20views&color=770677&style=for-the-badge&logo=star" alt="vernonthedev" style="padding-right:20px;" />
