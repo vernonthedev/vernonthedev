@@ -104,6 +104,7 @@ offline systems.
 -->
 
 ## Current Projects
+- 💳 [MarzPay](https://wallet.wearemarz.com/) - Fintech payment platform. Collaborated with the team on website development and developer documentation.
 - 💊 [PharmaFlow](https://pharmaflow.eu.cc) - Pharmacy Management System for managing pharmacy stock and multi-branch operations.<br>
 - 👀 [Veike Salon Supplies](https://veikesalonsupplies.com) - Ecommerce Platform for Salon & High quality beauty products.<br>
 - 🧙‍♂️ [Care Confirm](https://careconfirm.medic.hk) - Helping therapists, & service professionals reduce missed appointments.<br>
@@ -131,6 +132,7 @@ offline systems.
 - 📜 [AfricaOS Documentation](https://africaos.duckdns.org/) - User Documentation for AfricaOS <br>
 - 🛡️ [Encryptd](https://encryptd.mintlify.site) - GitHub package that encrypts and decrypts .env files to .enc that can be added to Git. <br>
 - 🤖 [Forge Review](https://github.com/vernonthedev/forge-review) - GitHub AI Code Reviewer powered by configurable OpenAI-compatible LLMs, reviews PRs asynchronously <br>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=65&section=footer"/>
 </p>
