@@ -104,7 +104,7 @@ offline systems.
 -->
 
 ## Current Projects
-- 💳 [MarzPay](https://wallet.wearemarz.com/) - Fintech payment platform. Collaborated with the team on website development and developer documentation.
+- ```Collab``` 💳 [MarzPay](https://wallet.wearemarz.com/) - Fintech payment platform. Collaborated with the team on website dev't & developer documentation.
 - 💊 [PharmaFlow](https://pharmaflow.eu.cc) - Pharmacy Management System for managing pharmacy stock and multi-branch operations.<br>
 - 👀 [Veike Salon Supplies](https://veikesalonsupplies.com) - Ecommerce Platform for Salon & High quality beauty products.<br>
 - 🧙‍♂️ [Care Confirm](https://careconfirm.medic.hk) - Helping therapists, & service professionals reduce missed appointments.<br>
